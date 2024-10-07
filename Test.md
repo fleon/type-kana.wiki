@@ -1,6 +1,8 @@
 <!-- test -->
 
-hi
+hi 
+<img width="32" alt="image" src="https://github.com/user-attachments/assets/c27c3db4-e53d-40c8-a293-5d08860086fa">
+
 
 | Item              | In Stock | Price |
 | :---------------- | :------: | ----: |
